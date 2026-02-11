@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>فريق فسح الرياضي | وادي السحتن</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="الموقع الرسمي لفريق فسح بوادي السحتن">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="container topbarInner">
+
+      <a class="brand2" href="index.html">
+        <img class="brandLogo" src="logo.png" alt="شعار فريق فسح الرياضي">
+        <span class="brandText">فريق فسح</span>
+      </a>
+
+      <button class="menuBtn" aria-label="القائمة" onclick="toggleMenu()">☰</button>
+
+
+      <nav id="menu2" class="menu2">
+        <a class="navLink active" href="index.html">الرئيسية</a>
+        <a class="navLink" href="sports-committee.html">اللجنة الرياضية</a>
+        <a class="navLink" href="social-committee.html">اللجنة الإجتماعية</a>
+        <a class="navLink" href="cultural-committee.html">اللجنة الثقافية</a>
+
+        <a class="navLink navCta" href="social-media.html">وسائل التواصل</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="pageHero">
+      <div class="container">
+
+        <h1 class="pageTitle">نبذة عن قرية فسح – وادي السحتن</h1>
+        <p class="pageSub">نبذة تاريخية عن القرية وموقعها وأهم ملامحها.</p>
+<div class="heroSlider" id="heroSlider">
+  <div class="slides">
+
+    <div class="slide active">
+      <img src="hero1.jpg" alt="">
+    </div>
+
+    <div class="slide">
+      <img src="hero2.jpg" alt="">
+    </div>
+
+    <div class="slide">
+      <img src="hero3.jpg" alt="">
+    </div>
+
+  </div>
+
+  <div class="sliderOverlay">
+    <h3 class="sliderBadge">قرية فسح - وادي السحتن</h3>
+    <p class="sliderHint">صور من الطبيعة والفعاليات</p>
+  </div>
+  <button class="sliderBtn prev" aria-label="السابق" onclick="sliderPrev()">‹</button>
+  <button class="sliderBtn next" aria-label="التالي" onclick="sliderNext()">›</button>
+
+  <div class="dots" id="sliderDots"></div>
+</div>
+
+
+        <!-- كرتين فقط (شعار + خريطة) -->
+<div class="heroGrid">
+
+  <div class="mapCard">
+    <h3 class="mapTitle">الموقع على الخريطة</h3>
+    <div class="mapBox">
+<iframe
+  src="https://www.google.com/maps?q=قرية%20فسح%20الرستاق&output=embed"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+    </div>
+  </div>
+
+  <div class="teamCard">
+    <h3 class="teamTitle">فريق فسح </h3>
+    <div class="teamMeta">التأسيس: 1980</div>
+    <img src="logo.png" alt="شعار فريق فسح الرياضي" class="teamLogo">
+  </div>
+
+</div>
+
+      </div>
+    </section>
+    <!-- المحتوى -->
+    <section class="pageSection">
+      <div class="container">
+        <div class="contentGrid">
+
+          <article class="contentCard">
+            <h2>نبذة مختصرة</h2>
+            <p>
+              قرية <b>فسح</b> هي إحدى القرى الواقعة في <b>وادي السحتن</b> بولاية <b>الرستاق</b> في
+              محافظة <b>جنوب الباطنة</b>، وتُعد من القرى العُمانية القديمة.
+              ساعد موقعها داخل الوادي على استقرار السكان منذ زمن بعيد، لما يتميز به من
+              توفر المياه وخصوبة الأراضي.
+            </p>
+            <p>
+              اعتمد أهالي القرية قديمًا على الزراعة، خاصة زراعة النخيل، إلى جانب تربية المواشي،
+              مستفيدين من الأفلاج والعيون المائية. كما تميزت القرية بالمنازل التقليدية المبنية
+              من الحجر والطين، وبروح التعاون والتكافل الاجتماعي بين أهلها.
+            </p>
+            <p>
+              ومع تطور الخدمات في السنوات الأخيرة، شهدت القرية تحسنًا في البنية الأساسية
+              مع احتفاظها بطابعها التراثي الأصيل.
+            </p>
+          </article>
+
+          <article class="contentCard">
+            <h2>لمحة تاريخية</h2>
+            <p>
+              يعود الاستقرار في القرية إلى فترات قديمة، حيث اعتمد الأهالي على الزراعة والرعي،
+              ثم تطورت الحياة مع التعليم والخدمات.
+            </p>
+          </article>
+
+          <article class="contentCard">
+            <h2>الموقع والطبيعة</h2>
+            <p>
+تتميز قرية <b>فسح</b> بولاية <b>الرستاق</b> بجمالها الخلّاب وروعة مناظرها الطبيعية،
+إذ تقع وسط الجبال الشاهقة في <b>وادي السحتن</b>، ويزيد عدد سكانها على
+<b>1500 نسمة</b>.
+</p>
+
+<p>
+وتشتهر القرية باتساع مزارعها وسهولها التي أصبحت عامرة في الوقت الراهن،
+ومن أبرز معالمها <b>الفلج الداؤودي</b> الذي يبلغ طول قناته حوالي
+<b>4 كيلومترات</b>، وبعمق يصل إلى <b>20 مترًا</b> عند منبعه.
+</p>
+
+<p>
+ويحد قرية فسح من الجهة الجنوبية <b>حصن الشريعة</b>، ومن الجهة الشمالية
+<b>حصن السافل</b>، كما تبعد عن مركز الولاية مسافة تقدر بـ
+<b>14 كيلومترًا</b>.
+</p>
+
+<p>
+وقد حظيت قرية فسح، ومعظم قرى وادي السحتن، بالعديد من الخدمات في عهد
+النهضة المباركة، ومن أبرزها <b>طريق وادي السحتن</b> الذي أسهم في تسهيل
+حركة التنقل بعد أن كان الأهالي يعانون من وعورة الطرق وصعوبة الوصول
+بين الجبال والأودية.
+</p>
+
+<p>
+ومع افتتاح طريق وادي السحتن، الذي يبلغ طوله حوالي <b>31 كيلومترًا</b>،
+أصبحت حركة التنقل أكثر سهولة ويسر، وتمتاز قرى الوادي عمومًا بالمزارع
+التي تحيط بقمم الجبال والمساحات الخضراء ذات المناظر الطبيعية الخلابة،
+حيث يندهش الزائر لأول مرة من جمال الطبيعة وتناسق الجبال والمزارع.
+</p>
+
+          </article>
+
+          <article class="contentCard">
+            <h2>الحياة الاجتماعية</h2>
+            <p>
+              يشتهر أهل القرية بالتعاون والتكاتف والمشاركة في المناسبات الاجتماعية
+              والفعاليات المختلفة.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footerX">
+    <div class="container">
+      <small>© <span id="year"></span> فريق فسح – وادي السحتن</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
